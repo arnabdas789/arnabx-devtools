@@ -1,9 +1,25 @@
-# ArnabX DevTools
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/arnabx-devtools/
+# ⚡ Arnabx Devtools
+### 20+ free developer tools in one place - JSON formatter, Base64, QR generator, password generator and more
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/arnabx-devtools/)
+<p>
+  <a href="https://arnabdas789.github.io/arnabx-devtools/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-12 free developer tools: JSON formatter, Base64, password generator, QR generator, word counter, case converter, UUID generator, URL encoder, timestamp converter, color picker, Lorem Ipsum and slug generator.
+</div>
 
-Built with HTML, CSS and JavaScript by Arnab Das.
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnabx-devtools/](https://arnabdas789.github.io/arnabx-devtools/)
+- **Source Code:** [https://github.com/arnabdas789/arnabx-devtools](https://github.com/arnabdas789/arnabx-devtools)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
